@@ -16,7 +16,7 @@ Writes one sentence (under 240 characters) to `/output/entry.txt` (or `$MAKEFUN_
 
 ## Entry
 
-> At 9 p.m. the waiter floated a $340 tasting menu past the crater window, and you paid it gladly, because Mara's grey-dust risotto at the next table was the best meal you have ever eaten 384,400 kilometres from home.
+> At 9 p.m. the waiter floated a $340 tasting menu past the crater window, and you paid it gladly, because Mara's grey-dust risotto was the best meal ever served 384,400 kilometres from home — and the view, unlike the bread, was free.
 
 ## License
 
